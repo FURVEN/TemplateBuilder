@@ -1,0 +1,23 @@
+purpose,variable,description,example,required
+translation,source_lang,원문 언어,"English",Y
+translation,target_lang,번역 목표 언어,"Korean",Y
+translation,tone,번역 톤/스타일,"비즈니스 문서",Y
+translation,text,번역할 원문 텍스트,"Please review the attached contract.",Y
+summary,length,요약 분량(문장 수/단락 수),"5문장",Y
+summary,audience,요약 독자,"실무자",Y
+summary,format,요약 출력 형식,"bullet",Y
+summary,text,요약할 원문 텍스트,"긴 문서 본문...",Y
+blog_post,topic,블로그 글 주제,"2026년 AI 트렌드",Y
+blog_post,audience,타깃 독자,"주니어 개발자",Y
+blog_post,length,글 길이 가이드,"1500자",Y
+blog_post,keywords,SEO 키워드(쉼표 구분),"AI 자동화, 프롬프트 엔지니어링",Y
+blog_post,tone,작성 톤,"친근하고 실용적",Y
+code_generation,language,생성할 코드 언어,"Python",Y
+code_generation,goal,코드 목적,"CSV를 읽어 요약 리포트 생성",Y
+code_generation,input_spec,입력 명세,"입력: sales.csv",Y
+code_generation,output_spec,출력 명세,"출력: summary.json",Y
+code_generation,constraints,제약 조건,"표준 라이브러리만 사용",Y
+qa_generation,difficulty,Q&A 난이도,"중급",Y
+qa_generation,count,문항 수,"10",Y
+qa_generation,format,문항 형식,"단답형",Y
+qa_generation,text,Q&A 생성 대상 텍스트,"학습 자료 본문...",Y
